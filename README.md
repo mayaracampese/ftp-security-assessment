@@ -59,3 +59,26 @@ No external systems were targeted.
 **Mayara Campese**
 
 Cybersecurity | Blue Team | Network Security
+
+## 9. Laboratory Evidence
+
+### 1. Lab Setup
+![Lab Setup](01-lab-setup.png)
+
+### 2. Network Configuration
+![Network Configuration](02-network-config.png)
+
+### 3. Connectivity Test
+![Connectivity Test](03-connectivity-test.png)
+
+### 4. Service Discovery
+![Service Discovery](04-service-discovery.png)
+
+### 5. Network Reachability
+![Network Reachability](05-network-reachability.png)
+
+### 6. FTP Port Scan
+![FTP Port Scan](06-ftp-port-scan.png)
+
+### 7. Authentication Test
+![Authentication Test](07-authentication-test.png)
